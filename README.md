@@ -57,6 +57,10 @@ M2M runs in the browser — there is nothing to install. Open the [live site](ht
 - Please respect the terms of the sources you read from.
 - M2M is a personal project, provided as-is.
 
+## 💡 Good to know
+
+Tap the M2M logo to open Sources, refresh after switching sources if the new one doesn't load, and give the first open up to a minute while the server wakes — plus more tips in [docs/good-to-know.md](docs/good-to-know.md).
+
 ## 📄 License
 
 Apache License 2.0 — see [LICENSE](LICENSE).
